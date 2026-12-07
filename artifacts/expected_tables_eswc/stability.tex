@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l c c c r r c c@{}}
+\toprule
+ & \multicolumn{2}{c}{rewritten} & & \multicolumn{2}{c}{top level} & & \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-6}
+Clustering & 0.1\% del. & last upd. & stream & comm. & largest & $Q_\mathrm{leaf}$ & $Q_\mathrm{top}$\\
+\midrule
+\multicolumn{8}{l}{\emph{LLM entity graph}}\\
+GraphRAG Leiden & 49\% & 49\% & 0.57 & 111 & 3{,}316 & 0.564 & 0.784 \\
+Consensus, 100 runs & 9\% & 12\% & 0.16 & 8{,}216 & 60 & 0.562 & 0.564 \\
+Soft consensus, 100 & 23\% & 25\% & 0.26 & 533 & 271 & 0.579 & 0.738 \\
+Cons.\ leaves + Leiden & 51\% & 53\% & 0.56 & 28 & 6{,}112 & 0.562 & 0.762 \\
+k-core (authors', RkH) & 2\% & 10\% & 0.08 & 1 & 40{,}345 & 0.427 & 0.000 \\
+\midrule
+\multicolumn{8}{l}{\emph{Wikidata films}}\\
+GraphRAG Leiden & 72\% & 80\% & 0.74 & 63 & 10{,}191 & 0.310 & 0.573 \\
+Consensus, 100 runs & 30\% & 33\% & 0.19 & 10{,}034 & 189 & 0.309 & 0.310 \\
+Soft consensus, 100 & 38\% & 41\% & 0.39 & 254 & 4{,}314 & 0.310 & 0.475 \\
+Cons.\ leaves + Leiden & 70\% & 72\% & 0.59 & 11 & 14{,}030 & 0.309 & 0.559 \\
+k-core (authors', RkH) & 8\% & 15\% & 0.06 & 1 & 67{,}934 & 0.126 & 0.000 \\
+\bottomrule
+\end{tabular}
